@@ -1,0 +1,21 @@
+{
+  "itemgroup.baking": "BakingAway",
+
+  "item.bakingaway.flour": "Мука",
+
+  "item.bakingaway.pie": "Пирог",
+  "item.bakingaway.sushi": "Суши",
+  "item.bakingaway.baked_cookie": "Печенье",
+
+  "item.bakingaway.spoon": "Ложка",
+  "item.bakingaway.iced_spoon": "Ложка с глазурью",
+  "item.bakingaway.donut": "Пончик",
+  "item.bakingaway.uniced_donut": "Пончик без глазури",
+  "item.bakingaway.burnt_donut": "Сгоревший пончик",
+  "item.bakingaway.uncooked_donut": "Непропечённое тесто",
+  "item.bakingaway.sweet_dough": "Сладкое тесто",
+  "block.bakingaway.sweet_dough": "Сладкое тесто",
+  "item.bakingaway.risen_sweet_dough": "Поднявшееся сладкое тесто",
+  "block.bakingaway.mill": "Жёрнов",
+  "item.bakingaway.mill": "Жёрнов"
+}
